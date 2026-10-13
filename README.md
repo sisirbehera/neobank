@@ -126,4 +126,13 @@ Dependabot (`.github/dependabot.yml`) opens weekly update PRs. Angular, Nx and V
 
 **Every day:** unit and Playwright tests, OpenAPI entries, a check of what the shared demo login can do with the new feature, a learning-log entry.
 
-**Later:** scheduled transfers · fixed deposits · spending insights · observability and backups · PDF statements and PWA.
+**Week 3: the gaps that keep it from being a real bank**
+
+- [ ] Day 13 – Email and forgot password: a mail service with one interface, a provider in production (free tier, chosen on the day) and a dev inbox page locally and in tests · password reset by emailed link: a single-use token, stored hashed, valid 30 minutes · the same answer whether or not the email is registered · a reset signs out every device and sends a security notification · emails in the user's language
+- [ ] Day 14 – Email verification, profile and settings: verify the email address after registering, with sending money to others blocked until it's verified · a profile page: name, email change (confirmed from the new address, the old one told), notification preferences, language and theme in one place · the shared demo login's profile stays read-only
+- [ ] Day 15 – Scheduled jobs and savings interest: a job runner whose runs are recorded once per job and day (idempotent), started on boot and by a daily GitHub Actions call to a secret-protected endpoint, because the free server sleeps · daily interest on savings balances, credited monthly as a ledger entry, in integer paise with one documented rounding rule (decision record)
+- [ ] Day 16 – Closing an account: move the remaining balance to another own account, then close · a closed account keeps its history and statement but can't send or receive money · confirmation step-up for 2FA users · admin view and notification
+- [ ] Day 17 – Backups and monitoring: structured JSON logs with a request ID on every line and response · version, commit and database latency in `/api/health` · a nightly encrypted `mongodump` from GitHub Actions (Atlas M0 has no backups), kept 7 days · a restore drill into the local Docker setup, written into the runbook
+- [ ] Day 18 – Wrap-up: demo script, docs, Lighthouse spot check, Week 3 summary in the learning log
+
+**Later:** scheduled and recurring transfers (reuses the Day 15 job runner) · fixed deposits · spending insights · PDF statements · virtual debit card · UPI-style handles and QR codes · simulated KYC · PWA.
