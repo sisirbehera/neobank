@@ -88,10 +88,11 @@ The dev server serves one language at `/` (English); `npx nx serve web --configu
 | Document                                     | Read it for                                                          |
 | -------------------------------------------- | -------------------------------------------------------------------- |
 | [docs/architecture.md](docs/architecture.md) | How the pieces fit, with diagrams of the money and sign-in flows     |
+| [docs/tech-stack.md](docs/tech-stack.md)     | Every technology used, why it was chosen, and where to learn more    |
 | [docs/features.md](docs/features.md)         | Every endpoint and the rules behind each feature                     |
 | [docs/runbook.md](docs/runbook.md)           | Deploying to Render + Atlas, operating the live app, fixing problems |
 | [docs/decisions/](docs/decisions/)           | Why things are built this way: one short note per big decision       |
-| [docs/demo-script.md](docs/demo-script.md)   | A 5-minute click-through for showing the app                         |
+| [docs/demo-script.md](docs/demo-script.md)   | A 7-minute click-through for showing the app                         |
 | [docs/learning-log.md](docs/learning-log.md) | What each day taught, including the bugs we hit                      |
 
 ## CI
