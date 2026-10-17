@@ -38,7 +38,7 @@ npm install
 npm start            # Angular on http://localhost:4200 + API on :3333
 ```
 
-No database setup is needed. If `MONGODB_URI` is empty, the API starts an **in-memory MongoDB replica set**, and its data resets when the API restarts. For persistent local data, run `docker compose up -d` and set `MONGODB_URI` in `.env` (see `.env.example`).
+No database setup is needed. With `MONGODB_URI` empty, the API uses the **Docker MongoDB** from `docker-compose.yml` if it is running (`docker compose up -d`; data survives restarts), and otherwise starts an **in-memory MongoDB replica set** whose data resets when the API restarts. The first log line says which one it chose. Set `MONGODB_URI` in `.env` to use any other database (see `.env.example`).
 
 In development the API seeds these logins on every start:
 

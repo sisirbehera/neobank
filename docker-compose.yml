@@ -1,5 +1,6 @@
 # Optional: a persistent local MongoDB (single-node replica set, so transactions work).
-# Without Docker, leave MONGODB_URI empty and the API starts an in-memory MongoDB.
+# With MONGODB_URI empty, the API uses this one when it is running, and
+# otherwise starts an in-memory MongoDB.
 #
 #   docker compose up -d
 #   MONGODB_URI=mongodb://localhost:27017/neobank?replicaSet=rs0&directConnection=true
